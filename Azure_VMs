@@ -1,1 +1,4 @@
 This documents my progress in deploying, securing, and deleting virtual machines in Azure. I'm deploying the VM once through the GUI and the second time I will leverage Terraform to manage the deployment.
+Some design and security configurations: 
+1) Windows VM OS version and disk: I went with Windows Server 2025 Datacenter x64, with the disk using Standard B2. Not a lot of computational power is needed for this basic lab, so for cost purposes, I used a b-series disk. 
+2) Network configuration: I only allowed port 3389 (RDP) through the VM setup and configured a set deny rule for ingress and egress using HTTP and SSH.
