@@ -1,0 +1,1 @@
+This documents my progress in deploying, securing, and deleting virtual machines in Azure. I'm deploying the VM once through the GUI and the second time I will leverage Terraform to manage the deployment.
